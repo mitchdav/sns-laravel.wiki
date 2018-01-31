@@ -6,7 +6,7 @@ Note that if you are using Lumen and want to use the Log facade, you'll need to 
 
 ```php
 $app->withFacades();
-// use Illuminate\Support\Facades\Log;
+use Illuminate\Support\Facades\Log;
 ```
 
 ```php
