@@ -106,3 +106,30 @@ class TestBroadcastJob implements ShouldQueue
     }
 }
 ```
+
+# Subscription Routes
+
+The service provider will register routes to receive subscription broadcasts which can be configured using a combination of the ```url``` and ```subscriptions.route``` options.
+
+```php
+// The base URL for each of the routes, which is used to give SNS the right subscription endpoints
+'url' => rtrim(env('APP_URL'), '/'),
+
+'defaults' => [
+    'subscriptions' => [
+        // This will be the default route for all subscriptions
+        'route' => '/sns',
+    ],
+],
+
+'subscriptions' => [
+    'test-broadcast' => [
+        // You can override the route on a per-subscription basis
+        'route' => '/sns/test-broadcast',
+    ],
+],
+```
+
+You can then list all of your routes with Laravel's ```route:list``` command:
+
+    php artisan route:list
