@@ -19,7 +19,7 @@ While you're in the ```.env``` file, you can change the ```BROADCAST_DRIVER``` v
 
 ## Laravel
 
-Then edit the ```config/broadcasting.php``` file, and add the following in the ```connections``` section.
+Then edit the ```config/broadcasting.php``` file, and add the following in the ```connections``` section:
 
 ```php
 'sns' => [
