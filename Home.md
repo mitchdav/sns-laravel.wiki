@@ -14,3 +14,5 @@ Using this library, you can send and receive broadcasts to and from SNS topics.
 | Laravel / Lumen Version | sns-laravel Version |
 |:-----------------------:|:-------------------:|
 | ```5.5``` | ```5.5.*``` |
+| ```5.4``` | ```5.4.*``` |
+| ```5.3``` | ```5.3.*``` |
