@@ -23,8 +23,6 @@ class RequestReceived extends Notification implements ShouldQueue, ShouldBroadca
 
     /**
      * Create a new notification instance.
-     *
-     * @return void
      */
     public function __construct($requestId)
     {
