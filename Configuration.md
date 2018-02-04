@@ -29,7 +29,7 @@ Then edit the ```config/broadcasting.php``` file, and add the following in the `
 
 ## Lumen
 
-Add the following to your ```bootstrap/app.php``` file:
+Add the following to your ```bootstrap/app.php``` file **after** ```$app->register(Mitchdav\SNS\LumenProvider::class);```:
 
 ```php
 config([
