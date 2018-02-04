@@ -6,11 +6,11 @@ You can install the library using Composer:
 
 You can target a specific version if necessary:
 
-| Laravel / Lumen Version | sns-laravel Version | Install Syntax |
-|:-----------------------:|:-------------------:|:--------------:|
-| ```5.5``` | ```5.5.*``` | ```composer require mitchdav/sns-laravel "5.5.*"``` |
-| ```5.4``` | ```5.4.*``` | ```composer require mitchdav/sns-laravel "5.4.*"``` |
-| ```5.3``` | ```5.3.*``` | ```composer require mitchdav/sns-laravel "5.3.*"``` |
+| Laravel / Lumen Version | Install Syntax |
+|:-----------------------:|:--------------:|
+| ```5.5``` | ```composer require mitchdav/sns-laravel "5.5.*"``` |
+| ```5.4``` | ```composer require mitchdav/sns-laravel "5.4.*"``` |
+| ```5.3``` | ```composer require mitchdav/sns-laravel "5.3.*"``` |
 
 The library supports both Laravel and Lumen, and the installation process differs here for each.
 
