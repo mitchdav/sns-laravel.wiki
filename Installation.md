@@ -8,6 +8,7 @@ You can target a specific version if necessary:
 
 | Laravel / Lumen Version | Install Syntax |
 |:-----------------------:|:--------------:|
+| ```5.6``` | ```composer require mitchdav/sns-laravel "5.6.*"``` |
 | ```5.5``` | ```composer require mitchdav/sns-laravel "5.5.*"``` |
 | ```5.4``` | ```composer require mitchdav/sns-laravel "5.4.*"``` |
 | ```5.3``` | ```composer require mitchdav/sns-laravel "5.3.*"``` |
